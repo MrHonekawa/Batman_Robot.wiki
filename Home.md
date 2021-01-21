@@ -1,1 +1,5 @@
-Welcome to the Batman_Robot wiki!
+Welcome to the Hope Page ----
+
+Nothing Posted Here
+
+Go To - BatMan Wiki
