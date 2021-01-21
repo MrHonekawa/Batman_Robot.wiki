@@ -21,3 +21,19 @@ You can learn and get info about `Batman_Robot`
 
 - `!BAN <USERNAME> <REASON>` ~ Brackets are not allowed
 - `/BAN <USERNAME> <REASON>` ~ Brackets are not allowed
+
+-: `MUTE` 
+
+- `!MUTE` Via replying to others message!
+- `/MUTE` Via replying to others msg!
+
+*there is other ways too but that user must have that user in your group for mute its no problem if it leaves too!*
+
+- `!MUTE <USERNAME>` ~ Brackets are not allowed
+- `/MUTE <USERNAME>` ~ Brackets are not allowed
+
+*if you want to leave a reason behind it*
+
+- `!MUTE <USERNAME> <REASON>` ~ Brackets are not allowed
+- `/MUTE <USERNAME> <REASON>` ~ Brackets are not allowed
+
