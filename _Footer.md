@@ -1,1 +1,1 @@
-Go To - WIKI
+Go To - BatMan Wiki
