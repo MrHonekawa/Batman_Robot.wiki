@@ -2,9 +2,9 @@ Welcome to the Batman_Robot wiki!
 
 You can learn and get info about `Batman_Robot`
 
-- FUNCTIONS :shipit: 
+#  FUNCTIONS :shipit: 
 
-# Manage Groups Without Any Problems!
+## Manage Groups Without Any Problems!
 
 -: `BAN`
 - You Can BAN People spamming in your custom group!
@@ -39,4 +39,5 @@ You can learn and get info about `Batman_Robot`
 
 -: `KICK`
 
-- `!KICK` ``` Via Replying to others MSG! ```
+- `!KICK` Via Replying to others MSG!
+- `/KICK` Via Replying to others MSG!
