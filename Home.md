@@ -1,4 +1,4 @@
-Welcome to the Hope Page ----
+Welcome to the Home Page ----
 
 Nothing Posted Here
 
