@@ -27,7 +27,7 @@ You can learn and get info about `Batman_Robot`
 - `!MUTE` Via replying to others MSG!
 - `/MUTE` Via replying to others MSG!
 
-*There is other ways too but that user must have that user in your group for mute its no problem if it leaves too!*
+*There is other ways too but user must be in your group*
 
 - `!MUTE <USERNAME>` ~ Brackets are not allowed
 - `/MUTE <USERNAME>` ~ Brackets are not allowed
@@ -41,3 +41,17 @@ You can learn and get info about `Batman_Robot`
 
 - `!KICK` Via Replying to others MSG!
 - `/KICK` Via Replying to others MSG!
+
+*There is other ways too but user must be in your group*
+
+- `!KICK <USERNAME>` ~ Brackets are not allowed
+- `/KICK <USERNAME>` ~ Brackets are not allowed
+
+*If you want to leave a reason behind it*
+
+- `/KICK <USERNAME> <REASON>` ~ Brackets are not allowed
+- `/KICK <USERNAME> <REASON>` ~ Brackets are not allowed
+
+---------------------------------------------------------
+
+![Made With Python](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
