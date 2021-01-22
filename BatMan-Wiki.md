@@ -24,16 +24,19 @@ You can learn and get info about `Batman_Robot`
 
 -: `MUTE` 
 
-- `!MUTE` Via replying to others message!
-- `/MUTE` Via replying to others msg!
+- `!MUTE` Via replying to others MSG!
+- `/MUTE` Via replying to others MSG!
 
-*there is other ways too but that user must have that user in your group for mute its no problem if it leaves too!*
+*There is other ways too but that user must have that user in your group for mute its no problem if it leaves too!*
 
 - `!MUTE <USERNAME>` ~ Brackets are not allowed
 - `/MUTE <USERNAME>` ~ Brackets are not allowed
 
-*if you want to leave a reason behind it*
+*If you want to leave a reason behind it*
 
 - `!MUTE <USERNAME> <REASON>` ~ Brackets are not allowed
 - `/MUTE <USERNAME> <REASON>` ~ Brackets are not allowed
 
+-: `KICK`
+
+- `!KICK` ``` Via Replying to others MSG! ```
